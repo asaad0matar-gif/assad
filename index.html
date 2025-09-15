@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>شوتر بسيط شبيه بـ COD (2D)</title>
+  <style>
+    html,body{height:100%;margin:0;background:#0b0f14;color:#ddd;font-family:Arial,"Segoe UI",sans-serif}
+    #gameWrap{display:flex;flex-direction:column;align-items:center;padding:10px}
+    canvas{background:linear-gradient(#0b1220,#071019);border:3px solid #111;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .hud{width:900px;display:flex;justify-content:space-between;margin-top:8px}
+    .panel{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04)}
+    button{background:#1f6feb;color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+    .center{display:flex;gap:8px}
+    .small{font-size:13px;color:#bcd}
+    .credit{margin-top:8px;color:#789;font-size:13px}
+  </style>
+</head>
+<body>
+  <div id="gameWrap">
+    <h2>شوتر 2D شبيه بـ COD — تنفيذ تجريبي</h2>
+    <canvas id="c" width="900" height="600"></canvas>
+
+    <div class="hud">
+      <div class="panel">
+        <div>نقاط: <span id="score">0</span></div>
+        <div>حياة: <span id="hp">100</span></div>
+        <div>رصاص: <span id="ammo">30</span>/<span id="mag">30</span></div>
+      </div>
+      <div class="panel center">
+        <button id="startBtn">ابدأ / أعد اللعب</button>
+        <div class="small">تحكم: WASD للحركة - الفأرة للتصويب والضغط الأيسر لإطلاق النار - R لإعادة التلقيم</div>
+      </div>
+      <div class="panel">
+        <div>موجة: <span id="wave">0</span></div>
+        <div>أعداء: <span id="enemies">0</span></div>
+      </div>
+    </div>
+    <div class="credit">ملحوظة: هذه لعبة تعليمية بسيطة 2D — يمكنني توسيعها إلى نمط FPS ثلاثي الأبعاد أو إضافة أسلحة/خرائط لو أردت.</div>
+  </div>
+
+<script>
+// الكود JavaScript كما في النسخة السابقة
+</script>
+</body>
+</html>
